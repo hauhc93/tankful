@@ -1,0 +1,18 @@
+# Tankful: Gas Mileage & MPG
+
+> Tankful is an iPhone fuel log that shows your real MPG every tank and warns you when your car starts using more fuel. No account, no ads, free CSV export.
+
+Tankful: Gas Mileage & MPG is an iPhone app by Hau Ha Cong. It is not the same app as "Tankful: MPG & Car Maintenance".
+
+- App Store: https://apps.apple.com/us/app/id6839511259
+- Website: https://hauhc93.github.io/tankful/
+- Support: https://hauhc93.github.io/tankful/support.html
+- Privacy: https://hauhc93.github.io/tankful/privacy.html
+
+## Facts
+- How do I calculate my real MPG? Fill the tank and note the odometer. At the next fill-up, divide the miles you drove by the gallons you added. Tankful does this for every tank: enter any two of gallons, price and total and it works out the third, and it handles partial fills and missed fill-ups correctly.
+- Is Tankful free? Yes. Logging fill-ups, MPG, Fuel Health status, the small widget, iCloud sync and CSV export are free. Tankful Pro, a yearly plan or a one-time lifetime purchase, adds more vehicles, your full history, Fuel Health cost details and larger widgets.
+- Do I need an account? No. There is no sign-up, no login and no ads. Your fuel log stays on your iPhone, syncs through your own private iCloud and is backed up to the Files app every day.
+- What is Fuel Health? Fuel Health learns your car's normal fuel economy and compares your latest tanks with the same season last year. When your MPG drops it tells you, estimates the extra cost per month and lists what to check: tire pressure, air filter, a roof box or cold weather.
+- Can I import my old fuel log? Yes. Tankful imports CSV files from Tankful, Fuelly-style exports or your own spreadsheet, and you can export everything to CSV at any time for free.
+- Does Tankful work with kilometers and liters? Yes. You can use miles or kilometers, gallons or liters, and MPG or L/100 km.
